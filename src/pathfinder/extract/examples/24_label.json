@@ -1,0 +1,48 @@
+{
+  "required_skills": [
+    [
+      "Clojure"
+    ]
+  ],
+  "nice_to_have_skills": [
+    "JDBC",
+    "Java",
+    "TypeScript",
+    "JavaScript"
+  ],
+  "primary_role_areas": [
+    "Shipping features end to end across a Clojure and JavaScript codebase",
+    "Debugging tricky backend issues",
+    "Shipping products of significant complexity",
+    "Solid computer science fundamentals"
+  ],
+  "secondary_role_areas": [
+    "Applying machine learning",
+    "Compiler theory",
+    "Building modern big data infrastructure",
+    "Database integrations",
+    "JVM tuning",
+    "Contributing to open-source projects"
+  ],
+  "role_categories": [
+    "backend engineering"
+  ],
+  "min_years_experience": null,
+  "max_years_experience": null,
+  "seniority": null,
+  "work_modes": [
+    "remote"
+  ],
+  "office_locations": [],
+  "remote_regions": [
+    "Global"
+  ],
+  "travel_required": null,
+  "visa_sponsorship": null,
+  "domain": [
+    "Business Intelligence"
+  ],
+  "salary_min": 110000,
+  "salary_max": 210000,
+  "salary_currency": "USD"
+}

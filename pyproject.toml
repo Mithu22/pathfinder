@@ -1,0 +1,51 @@
+[project]
+name = "pathfinder"
+version = "0.1.0"
+description = "Agentic job-search copilot: finds, scores, and drafts outreach for job postings, with a human-approval gate."
+readme = "README.md"
+authors = [
+    { name = "Maithreyi Rajagopalan", email = "1277905+Mithu22@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.0",
+    "anthropic>=1.11.0",
+    "fastapi>=0.141.1",
+    "fastembed>=0.9.1",
+    "httpx>=0.28.1",
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.5",
+    "pydantic-settings>=2.15.0",
+    "pyyaml>=6.0.3",
+    "sqlalchemy>=2.0.53",
+    "uvicorn[standard]>=0.52.4",
+]
+
+[project.scripts]
+pathfinder = "pathfinder:main"
+pathfinder-init-db = "pathfinder.init_db:main"
+pathfinder-ingest = "pathfinder.ingest.run:main"
+pathfinder-extract = "pathfinder.extract.run:main"
+pathfinder-embed = "pathfinder.match.run:main"
+pathfinder-match-skills = "pathfinder.match.skills_run:main"
+pathfinder-score = "pathfinder.match.score_run:main"
+pathfinder-run = "pathfinder.pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[dependency-groups]
+dev = [
+    "mypy>=2.3.1",
+    "pytest>=9.1.1",
+    "ruff>=0.16.7",
+    "types-pyyaml>=6.0.12.20260906",
+]

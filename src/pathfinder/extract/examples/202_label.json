@@ -1,0 +1,54 @@
+{
+  "required_skills": [
+    [
+      "TypeScript",
+      "Ruby",
+      "Go"
+    ],
+    [
+      "LLM APIs"
+    ],
+    [
+      "AI coding tools"
+    ]
+  ],
+  "nice_to_have_skills": [
+    "automation platforms (e.g. Slack's API, GitHub Actions, or similar)",
+    "Terraform",
+    "Kubernetes"
+  ],
+  "primary_role_areas": [
+    "Building AI-enabled internal tools and agents",
+    "Writing bots and integrations for Slack, PagerDuty and other systems",
+    "Building internal dashboards",
+    "Integrating LLM APIs and AI coding tools into internal systems",
+    "Automating incident response and support workflows",
+    "Writing scripts, small services and automations",
+    "Owning projects end to end"
+  ],
+  "secondary_role_areas": [
+    "Building side-project bots or tools that automate things"
+  ],
+  "role_categories": [
+    "internal tools engineering",
+    "AI engineering"
+  ],
+  "min_years_experience": 0,
+  "max_years_experience": 2,
+  "seniority": null,
+  "work_modes": [
+    "onsite"
+  ],
+  "office_locations": [
+    "San Francisco"
+  ],
+  "remote_regions": [],
+  "travel_required": null,
+  "visa_sponsorship": false,
+  "domain": [
+    "database platform"
+  ],
+  "salary_min": 120000,
+  "salary_max": 160000,
+  "salary_currency": "USD"
+}

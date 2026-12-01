@@ -1,0 +1,55 @@
+{
+  "required_skills": [
+    [
+      "Golang"
+    ],
+    [
+      "Cloud Services (e.g. AWS, Google Cloud, or others)"
+    ],
+    [
+      "web servers"
+    ],
+    [
+      "network protocols"
+    ]
+  ],
+  "nice_to_have_skills": [
+    "Terraform",
+    "Kubernetes",
+    "Lua",
+    "React",
+    "Next.js"
+  ],
+  "primary_role_areas": [
+    "Scaling high-performance systems in the cloud",
+    "Serving petabytes of data and billions of requests",
+    "Designing, building and debugging systems in production",
+    "Deploying, routing and serving customer traffic at the edge",
+    "Protecting the platform and customers from abuse"
+  ],
+  "secondary_role_areas": [],
+  "role_categories": [
+    "infrastructure engineering",
+    "backend engineering"
+  ],
+  "min_years_experience": 5,
+  "max_years_experience": null,
+  "seniority": null,
+  "work_modes": [
+    "hybrid",
+    "remote"
+  ],
+  "office_locations": [
+    "San Francisco",
+    "New York"
+  ],
+  "remote_regions": [],
+  "travel_required": null,
+  "visa_sponsorship": null,
+  "domain": [
+    "Agentic Infrastructure"
+  ],
+  "salary_min": 196000,
+  "salary_max": 294000,
+  "salary_currency": "USD"
+}

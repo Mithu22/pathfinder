@@ -1,0 +1,85 @@
+# A sample profile. Copy it to profile.yaml (git-ignored) and describe yourself:
+#   cp profile.example.yaml profile.yaml
+# Pathfinder scores every posting against this file. Rough is fine to start; refine it as
+# you see real rankings. Every list is matched ignoring case.
+
+candidate:
+  name: Alex Example
+  years_experience: 6
+  background: >
+    Backend engineer with six years of API and data-platform work, moving toward
+    AI-enabled backend roles.
+  current_status: "Open to work"
+  # Postings that say they don't sponsor are excluded; ones that say nothing are kept and
+  # flagged "ask".
+  needs_visa_sponsorship: false
+
+target_roles:
+  titles:
+    - "Software Engineer"
+    - "Backend Engineer"
+    - "Senior Software Engineer"
+    - "Platform Engineer"
+  must_have_seniority: ["Mid", "Senior", "II", "III"]
+  # Kinds of role, as a recruiter would name them. Preferred scores highest, also_open_to
+  # half, avoid is pushed down. A tier name matches a posting's category as whole words.
+  role_categories:
+    preferred:
+      - "backend engineering"
+      - "platform engineering"
+    also_open_to:
+      - "infrastructure engineering"
+    avoid:
+      - "reliability engineering"
+      - "frontend engineering"
+  # The day-to-day work you want, written the way postings describe it. Keep it short:
+  # together with titles, skills and domains this becomes the search query.
+  work_areas:
+    - "Building backend services and APIs"
+    - "Designing distributed systems"
+  # Titles with any of these words are skipped before any paid call (whole words).
+  exclude_titles: ["Manager", "Director", "VP", "Vice President", "Head of", "Intern"]
+  # Only titles containing one of these are extracted (a free filter before paying Claude).
+  include_title_keywords: ["engineer", "developer", "architect", "technical staff"]
+
+skills:
+  # Levels drive the skill score: strong 1.0, learning 0.5, past 0.3. A skill belongs to
+  # one level only.
+  strong:
+    - Python
+    - SQL / relational databases
+    - AWS
+    - REST API design
+    - distributed systems
+  learning:
+    - Go
+    - Kubernetes
+    - LLM APIs
+  past:
+    - Java
+    - JavaScript
+
+company_preferences:
+  stage: ["Series B", "Series C", "public"]
+  size_preference: "No hard limit"
+  domains_of_interest:
+    - developer tools
+    - data infrastructure
+    - LLM platforms
+  target_companies: []
+
+location:
+  # Acceptable work modes, most preferred first.
+  work_modes: ["hybrid", "remote"]
+  # Hybrid / onsite: an office in one of these (whole words, so "San Francisco, CA" counts).
+  office_cities: ["San Francisco", "Bay Area", "Oakland", "San Jose"]
+  # Remote: the role must allow working from one of these.
+  remote_regions: ["US", "USA", "United States", "North America", "Global"]
+  travel_ok: true
+  timezone: "America/Los_Angeles"
+
+# Hard no's the fields above can't express (not used by the scorer yet).
+dealbreakers: []
+
+notes: >
+  This file only drives the ranking; it never touches your résumé.

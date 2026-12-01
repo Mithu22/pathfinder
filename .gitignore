@@ -1,0 +1,21 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment / secrets — never commit these
+.env
+.env.*
+!.env.example
+
+# Local scratch data (postings, labeled sets, contacts)
+data/
+
+# Your own search profile (personal); profile.example.yaml is the shared sample
+profile.yaml
+
+# OS
+.DS_Store
